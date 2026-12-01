@@ -3,8 +3,34 @@ name: Verify libraries
 on:
   push:
     branches: [main]
+    paths:
+      - '.github/workflows/ci.yml'
+      - 'examples/angular/**'
+      - 'packages/**'
+      - 'public/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'jsconfig.json'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'tsconfig.lib.json'
+      - 'vite.config.js'
   pull_request:
     branches: [main]
+    paths:
+      - '.github/workflows/ci.yml'
+      - 'examples/angular/**'
+      - 'packages/**'
+      - 'public/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'jsconfig.json'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'tsconfig.lib.json'
+      - 'vite.config.js'
 
 permissions:
   contents: read
