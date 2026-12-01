@@ -1,7 +1,6 @@
 # Grafo de Materias
 
-Aplicación web interactiva para visualizar correlativas de materias universitarias como un grafo
-dirigido.
+Un árbol de habilidades para compartir cómo vas con la carrera.
 
 ![Graph Visualization](https://img.shields.io/badge/Graph-Cytoscape.js-blue)
 ![License](https://img.shields.io/badge/License-BSD%203--Clause-green)
